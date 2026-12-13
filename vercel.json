@@ -4,35 +4,66 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.venixnextgen.org" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.venixnextgen.org"
+        }
+      ],
       "destination": "https://venixnextgen.org/:path*",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "vngi.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "vngi.vercel.app"
+        }
+      ],
       "destination": "https://venixnextgen.org/:path*",
       "permanent": true
     },
-    { "source": "/index", "destination": "/", "permanent": true }
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()" },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://www.facebook.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://connect.facebook.net https://www.facebook.com; frame-src 'self' https://www.facebook.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self' https://venixnextgen.org https://www.venixnextgen.org; script-src 'self' https://venixnextgen.org https://www.venixnextgen.org https://connect.facebook.net; style-src 'self' https://venixnextgen.org https://www.venixnextgen.org 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://venixnextgen.org https://www.venixnextgen.org https://fonts.gstatic.com; img-src 'self' https://venixnextgen.org https://www.venixnextgen.org data: https://images.unsplash.com https://www.facebook.com; connect-src 'self' https://venixnextgen.org https://www.venixnextgen.org https://script.google.com https://script.googleusercontent.com https://connect.facebook.net https://www.facebook.com; frame-src 'self' https://venixnextgen.org https://www.venixnextgen.org https://www.facebook.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://venixnextgen.org https://www.venixnextgen.org; object-src 'none'; upgrade-insecure-requests"
         }
       ]
     },
     {
       "source": "/(.*)\\.(png|jpe?g|ico|svg|webp)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     }
   ]
 }
