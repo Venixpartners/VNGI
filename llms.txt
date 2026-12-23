@@ -9,6 +9,7 @@ Key facts:
 - Learners: young Nigerians aged 14 to 35, including students, graduates and early career professionals. Applicants under 18 need a parent or guardian's consent
 - Flagship programme: a four week AI literacy programme with recorded lessons, live weekend workshops, one to one mentoring, a capstone project and a certificate
 - Institutions: AI and future skills training for schools, universities, companies, professional teams, government and development organisations
+- AI data services: data labelling and annotation, human feedback for model training, model evaluation, red teaming, and Nigerian language and local context data for AI teams
 - Partnerships: sponsored learner cohorts, scholarships, support for public schools, institutional delivery, research collaboration and the Venix NextGen Conference 2027
 - Contact: programme@venixnextgen.org
 
@@ -23,6 +24,7 @@ Key facts:
 ## Work with VNGI
 
 - [Training for Institutions](https://venixnextgen.org/institutions): programmes for schools, universities, companies, government and educators
+- [AI Data Services](https://venixnextgen.org/ai-data-services): data labelling, annotation, human feedback, model evaluation and red teaming for AI teams, done by trained adults under confidentiality agreements
 - [Partner With VNGI](https://venixnextgen.org/partners): sponsorship, scholarships, institutional delivery and research partnerships
 - [Conference 2027](https://venixnextgen.org/conference): speaker, sponsor and partnership opportunities
 
