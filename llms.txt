@@ -1,0 +1,40 @@
+# Venix NextGen Initiative (VNGI)
+
+> Venix NextGen Initiative is a nonprofit company limited by guarantee registered in Nigeria (RC 9688595) and based in Lagos. It prepares young people and institutions for emerging technology. Its current focus is artificial intelligence: teaching people to understand, question, verify, guide and responsibly apply AI, rather than simply use AI tools.
+
+Key facts:
+
+- Legal name: Venix NextGen Initiative Ltd/Gte, incorporated 16 July 2026 under the Companies and Allied Matters Act 2020
+- Location: Lagos, Nigeria. The first cohort, in July and August 2026, was delivered virtually
+- Learners: young Nigerians aged 14 to 35, including students, graduates and early career professionals. Applicants under 18 need a parent or guardian's consent
+- Flagship programme: a four week AI literacy programme with recorded lessons, live weekend workshops, one to one mentoring, a capstone project and a certificate
+- Institutions: AI and future skills training for schools, universities, companies, professional teams, government and development organisations
+- Partnerships: sponsored learner cohorts, scholarships, support for public schools, institutional delivery, research collaboration and the Venix NextGen Conference 2027
+- Contact: programme@venixnextgen.org
+
+## Learn
+
+- [AI Literacy Programme](https://venixnextgen.org/programme): the four week curriculum covering how large language models work, prompting and critical evaluation, guiding and training AI with context, examples and feedback, and human judgment
+- [Learning Philosophy](https://venixnextgen.org/philosophy): understand, question, verify, train, apply and judge
+- [Who We Serve](https://venixnextgen.org/audience): students, graduates and professionals
+- [Apply](https://venixnextgen.org/apply): application form for the next cohort
+- [VNGI Lab](https://lab.venixnextgen.org/): online practice space for AI verification challenges
+
+## Work with VNGI
+
+- [Training for Institutions](https://venixnextgen.org/institutions): programmes for schools, universities, companies, government and educators
+- [Partner With VNGI](https://venixnextgen.org/partners): sponsorship, scholarships, institutional delivery and research partnerships
+- [Conference 2027](https://venixnextgen.org/conference): speaker, sponsor and partnership opportunities
+
+## About
+
+- [About VNGI](https://venixnextgen.org/about): mission, vision and approach
+- [Frequently Asked Questions](https://venixnextgen.org/faq): short answers about the programme, training for organisations and partnerships
+- [Board](https://venixnextgen.org/board) and [Team](https://venixnextgen.org/team)
+- [Impact](https://venixnextgen.org/impact) and [Research and Insights](https://venixnextgen.org/insights)
+
+## Policies
+
+- [Responsible AI](https://venixnextgen.org/responsible-ai)
+- [Safeguarding and Child Protection](https://venixnextgen.org/safeguarding)
+- [Privacy Policy](https://venixnextgen.org/privacy)
